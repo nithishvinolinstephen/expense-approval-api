@@ -4,6 +4,12 @@ A REST API that routes employee expense claims to the right approver. Each claim
 
 **Stack:** Python · FastAPI · Pydantic · PostgreSQL (psycopg 3) · pytest
 
+## Screenshot
+
+<!-- Add a screenshot of http://127.0.0.1:8000/docs as docs/swagger.png, then replace this comment with:
+![Swagger UI showing the expense endpoints](docs/swagger.png)
+-->
+
 ## Approval rules
 
 Rules run in order. The first match wins.
@@ -101,3 +107,11 @@ seed_db.py  load_csv.py
 data/    expenses.csv  expenses.json  schema.sql
 tests/   test_service.py  test_api.py
 ```
+
+## About
+
+Built while preparing for a Forward Deployed Engineer role. My weekly practice exercises are in [forward-deployed-engineer-practice](https://github.com/nithishvinolinstephen/forward-deployed-engineer-practice).
+
+## License
+
+[MIT](LICENSE)
