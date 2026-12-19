@@ -6,9 +6,9 @@ A REST API that routes employee expense claims to the right approver. Each claim
 
 ## Screenshot
 
-<!-- Add a screenshot of http://127.0.0.1:8000/docs as docs/swagger.png, then replace this comment with:
-![Swagger UI showing the expense endpoints](docs/swagger.png)
--->
+
+![Swagger UI showing the expense endpoints](docs/Screenshot1.png)
+![Swagger UI showing the expense endpoints](docs/Screenshot2.png)
 
 ## Approval rules
 
